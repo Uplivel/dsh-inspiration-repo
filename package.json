@@ -1,0 +1,52 @@
+{
+  "name": "dsh-inspiration-repo",
+  "version": "0.1.0",
+  "description": "灵感仓库：左侧栏里的工程储存站，收录 DSH 插件、Blender 工程和其他本地项目。",
+  "license": "MIT",
+  "author": "Uplivel",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Uplivel/dsh-inspiration-repo.git"
+  },
+  "homepage": "https://github.com/Uplivel/dsh-inspiration-repo#readme",
+  "bugs": {
+    "url": "https://github.com/Uplivel/dsh-inspiration-repo/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "blender",
+    "project-manager",
+    "warehouse"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "host",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "docs"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}

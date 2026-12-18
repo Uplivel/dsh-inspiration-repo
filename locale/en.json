@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Inspiration repository",
+    "description": "The “Inspiration repository” sidebar entry is a local project store: collect your DSH plugins, Blender projects and other local projects, with automatic type detection, file counts and sizes, search, type filters, tags, pinning and notes. Open a project to see its .blend files and folder contents or reveal it in your file manager. Only folder locations and notes are stored; your files are never moved, copied or deleted, and data stays on this machine. The agent can also file and find projects with the inspiration_* tools."
+  }
+}
